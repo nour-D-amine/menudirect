@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@font-face { font-family: Archivo; src: url("/fonts/archivo-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Archivo; src: url("/fonts/archivo-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("/fonts/space-grotesk-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+/* Charte MenuDirect (brand kit du 1er décembre 2026). */
+@theme inline {
+  --font-sans: Archivo, Arial, sans-serif;
+  --font-heading: Archivo, Arial, sans-serif;
+  --font-figure: "Space Grotesk", ui-monospace, monospace;
+  --color-canvas: #F7F5F0;
+  --color-surface: #FDFCF9;
+  --color-ink: #1A1917;
+  --color-muted-ink: #6E6A62;
+  --color-line: #ECE7DE;
+  --color-field: #E7E2D9;
+  --color-dash: #15140F;
+  --color-wa: #25D366;
+  --color-bubble: #D9FDD3;
+  --radius-control: 12px;
+  --radius-card: 16px;
+  --radius-cat: 22px;
+  --radius-sheet: 30px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  --background: #F7F5F0;
+  --foreground: #1A1917;
+  --border: #ECE7DE;
+  --ring: #1A1917;
+  --muted: #ECE7DE;
+  --muted-foreground: #6E6A62;
+  --primary: #1A1917;
+  --primary-foreground: #FDFCF9;
+  --radius: 12px;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--color-bubble); }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+}
+
+.figure { font-family: var(--font-figure); font-weight: 700; font-variant-numeric: tabular-nums; }
+.pattern { background-image: url("/img/menudirect-food-pattern.webp"); background-size: 520px 520px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
