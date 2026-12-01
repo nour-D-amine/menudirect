@@ -1,4 +1,7 @@
 {
   "cleanUrls": true,
-  "outputDirectory": "frontend"
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
 }
