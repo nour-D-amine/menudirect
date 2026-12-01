@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>MenuDirect — Vos commandes, directement sur WhatsApp</title>
+<title>MenuDirect — Plus de commandes ce soir, des clients qui reviennent demain</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -277,7 +277,7 @@
   /* Floating POS card */
   .pos-card {
     position: absolute;
-    bottom: -20px;
+    bottom: -72px;
     right: -60px;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -314,11 +314,12 @@
 
   @media (max-width: 960px) {
     .mockup-wrap { min-height: 680px; }
-    .pos-card { right: 0; }
+    .pos-card { position: static; margin: 16px 0 0; min-width: 0; }
+    .nav-cta { white-space: nowrap; font-size: 13px; padding: 8px 12px; }
   }
   @media (max-width: 420px) {
     .phone { transform: scale(0.92); }
-    .pos-card { right: 50%; transform: translateX(50%); bottom: 0; }
+    .pos-card { transform: none; }
   }
 
   /* ---------- STATS BAND ---------- */
@@ -616,7 +617,7 @@
 
   .benefits-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     margin-top: 48px;
   }
@@ -918,10 +919,9 @@
     <a href="#" class="logo"><img src="logo-clean.png" alt="MenuDirect" style="height:24px;width:auto;" fetchpriority="high"></a>
     <div class="nav-links">
       <a href="#how">Comment ça marche</a>
-      <a href="#pricing">Tarifs</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="https://calendar.app.google/fDMi2eQRbU1Qo3nm6" target="_blank" rel="noopener" class="nav-cta">Réserver un appel</a>
+    <a href="https://wa.me/33785557054?text=Bonjour%2C%20je%20voudrais%20parler%20de%20mon%20restaurant%20avec%20MenuDirect" target="_blank" rel="noopener" class="nav-cta">Parlons de votre restaurant</a>
   </div>
 </nav>
 
@@ -929,294 +929,104 @@
 <header class="hero" id="hero-scroll">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <div class="badge-pill fade-up" style="margin-left:auto;margin-right:auto;"><span class="dot"></span>SOLUTION CLÉ EN MAIN · PROPULSÉE PAR SNACK-FLOW</div>
       <h1 class="hero-title fade-up d1">
-        Pendant le rush,<br>
-        vous perdez des clients.<br>
-        <span class="accent">On répare ça.</span>
+        Plus de commandes ce soir.<br>
+        <span class="accent">Des clients qui reviennent demain.</span>
       </h1>
       <p class="hero-sub fade-up d2">
-        MenuDirect transforme votre WhatsApp en machine à commandes. On configure tout pour vous : menu, intégration caisse, QR code. Vous prenez votre première commande dans 24h.
+        Vos clients commandent sur WhatsApp. 0&nbsp;% de commission sur vos ventes.
       </p>
       <div class="cta-row fade-up d3" style="justify-content:center;">
-        <a href="https://calendar.app.google/fDMi2eQRbU1Qo3nm6" target="_blank" rel="noopener" class="btn-primary">Réserver un appel <span class="arrow">→</span></a>
+        <a href="https://wa.me/33785557054?text=Bonjour%2C%20je%20voudrais%20parler%20de%20mon%20restaurant%20avec%20MenuDirect" target="_blank" rel="noopener" class="btn-primary">Parlons de votre restaurant <span class="arrow">→</span></a>
       </div>
-      <div class="friction fade-up d3" style="text-align:center;">15 minutes au téléphone · On regarde ça ensemble · Sans engagement</div>
     </div>
   </div>
 
   <div class="container floating-chat-container fade-up d2">
     <div class="floating-chat" id="chat-trigger">
-      <div class="bubble bubble-in anim-bubble">Salut ! Je voudrais commander pour ce soir s'il vous plaît. <span class="time">19:02</span></div>
-      
+      <div class="bubble bubble-in anim-bubble">Bonjour, je voudrais commander pour ce soir. <span class="time">19:02</span></div>
+
       <div class="bubble bubble-out anim-bubble">
-        Bienvenue ! Voici notre carte :
+        Commandez en quelques clics. Aucun compte à créer.
         <div class="list-card">
-          <div class="item"><span>Tacos</span><span class="chev">›</span></div>
-          <div class="item"><span>Burgers</span><span class="chev">›</span></div>
-          <div class="item"><span>Boissons</span><span class="chev">›</span></div>
+          <div class="item"><span>Commander</span><span class="chev">›</span></div>
         </div>
-        <span class="time">19:02 
-          <svg class="double-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L7 17l-5-5"></path><path d="M22 10l-7.5 7.5L13 16"></path></svg>
-        </span>
-      </div>
-      
-      <div class="bubble bubble-in anim-bubble">Je vais prendre un Menu XL French Burger <span class="time">19:03</span></div>
-      
-      <div class="bubble bubble-out anim-bubble">
-        Parfait. Quelle boisson avec ça ?
-        <span class="time">19:03 
-          <svg class="double-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L7 17l-5-5"></path><path d="M22 10l-7.5 7.5L13 16"></path></svg>
-        </span>
+        <span class="time">19:02 <svg class="double-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L7 17l-5-5"></path><path d="M22 10l-7.5 7.5L13 16"></path></svg></span>
       </div>
 
-      <div class="bubble bubble-in anim-bubble">Coca Zéro bien frais 🧊 <span class="time">19:03</span></div>
-      
       <div class="bubble bubble-out anim-bubble">
-        Ajouté · 11,90€
-        <span class="sub">Votre commande est prête à être validée.</span>
-        <span class="time">19:04 
-          <svg class="double-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L7 17l-5-5"></path><path d="M22 10l-7.5 7.5L13 16"></path></svg>
-        </span>
+        Récapitulatif de votre commande · Smash Double, Frites
+        <span class="sub">Total : 11,50&nbsp;€ · À venir récupérer au restaurant</span>
+        <span class="time">19:04 <svg class="double-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L7 17l-5-5"></path><path d="M22 10l-7.5 7.5L13 16"></path></svg></span>
       </div>
-      
+
       <div class="pos-card anim-pos">
         <span class="pulse"></span>
         <div class="pos-text">
-          <div class="p1">Commande reçue en caisse</div>
-          <div class="p2">HubRise · Ticket #247 · Il y a 2s</div>
+          <div class="p1">Commande reçue en cuisine</div>
+          <div class="p2">Ticket #247 · Il y a 2s</div>
         </div>
       </div>
     </div>
   </div>
 </header>
 
-<!-- STATS -->
-<section class="stats">
-  <div class="container stats-grid">
-    <div class="stat-card">
-      <div class="stat-num">3 Md</div>
-      <div class="stat-label">d'utilisateurs WhatsApp dans le monde</div>
-      <div class="stat-source">Statista, 2025</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-num">60 %</div>
-      <div class="stat-label">des clients préfèrent commander par message</div>
-      <div class="stat-source">uEngage, 2025</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-num">24 h</div>
-      <div class="stat-label">pour être opérationnel avec MenuDirect</div>
-      <div class="stat-source">Engagement inclus</div>
-    </div>
-  </div>
-</section>
-
-<!-- VOICES -->
-<section class="voices">
-  <div class="container">
-    <div class="section-header">
-      <span class="eyebrow">Paroles de restaurateurs</span>
-      <h2 class="section-title">Ce qu'ils en disent, <span class="accent">aux États-Unis.</span></h2>
-      <p class="section-lede">Des fast-foods américains utilisent déjà WhatsApp pour leurs commandes depuis des années. On a traduit leurs témoignages, récupérés directement sur les sites des solutions qu'ils utilisent.</p>
-    </div>
-    <div class="voices-grid">
-      <div class="voice-card">
-        <div class="voice-photo" style="background-image:url('https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900&q=75&auto=format&fit=crop');"></div>
-        <div class="voice-body">
-          <p class="voice-quote">On était opérationnels, le système tournait, on prenait des commandes en deux jours. Les modifications sont rapides à en devenir fous — j'envoie juste un email à notre interlocuteur et c'est comme s'il ne travaillait que pour moi.</p>
-          <div class="voice-who">
-            <div class="name">Restaurateur indépendant</div>
-            <div class="where">États-Unis · via 247waiter.com</div>
-          </div>
-        </div>
-      </div>
-      <div class="voice-card">
-        <div class="voice-photo" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=75&auto=format&fit=crop');"></div>
-        <div class="voice-body">
-          <p class="voice-quote">Mon activité a augmenté de manière substantielle depuis que j'ai souscrit. Aucune plainte. Le support est au top, les frais sont très raisonnables — on ne pourrait littéralement plus travailler sans ça.</p>
-          <div class="voice-who">
-            <div class="name">Propriétaire de deli</div>
-            <div class="where">États-Unis · via 247waiter.com</div>
-          </div>
-        </div>
-      </div>
-      <div class="voice-card">
-        <div class="voice-photo" style="background-image:url('https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=900&q=75&auto=format&fit=crop');"></div>
-        <div class="voice-body">
-          <p class="voice-quote">Merci pour ce lien de commande WhatsApp formidable. Ça fait plus de deux ans qu'on utilise la plateforme. C'est très facile pour les clients, et aujourd'hui presque toutes nos commandes quotidiennes passent par ce lien.</p>
-          <div class="voice-who">
-            <div class="name">Gérant de restaurant</div>
-            <div class="where">États-Unis · via WhatsOrder.com</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROBLEM -->
+<!-- L'HABITUDE EST LÀ -->
 <section class="block">
   <div class="container">
     <div class="section-header">
-      <span class="eyebrow">Le vrai problème</span>
-      <h2 class="section-title">Vous reconnaissez <span class="accent">cette situation ?</span></h2>
-      <p class="section-lede">Trois fuites silencieuses qui vident votre caisse chaque service. Vous les connaissez par cœur.</p>
+      <h2 class="section-title">Ils prennent tous leurs commandes <span class="accent">sur WhatsApp.</span></h2>
+      <p class="section-lede">Vos clients ont déjà le réflexe. À vous d’en profiter, sans pourcentage sur vos ventes.</p>
     </div>
-
-    <div class="problems">
-      <div class="problem">
-        <div class="problem-num">01</div>
-        <div class="problem-title">Le téléphone qui sonne dans le vide</div>
-        <div class="problem-body">Midi, coup de feu. Trois cuissons en cours, deux clients au comptoir, et le téléphone qui sonne sans qu'on puisse décrocher. C'est une commande qui part ailleurs, et ça fait mal à chaque fois.</div>
-      </div>
-      <div class="problem">
-        <div class="problem-num">02</div>
-        <div class="problem-title">Les commissions qui grignotent tout</div>
-        <div class="problem-body">Vous cuisinez, vous emballez, vous donnez le sourire. Les plateformes prennent 25 à 35 %. Au bout du mois, c'est votre salaire qui y passe, pas le leur.</div>
-      </div>
-      <div class="problem">
-        <div class="problem-num">03</div>
-        <div class="problem-title">Des clients qu'on ne revoit jamais</div>
-        <div class="problem-body">Votre client a adoré. Mais sur la plateforme, la semaine suivante, l'algorithme lui propose le voisin. Vous avez fait le travail, quelqu'un d'autre garde la relation.</div>
-      </div>
-    </div>
-
-    <p class="transition-phrase">Et si vos habitués pouvaient vous commander directement, sur l'application qu'ils ont déjà ouverte entre deux messages à leur mère ?</p>
+  </div>
+  <div class="container stats-grid">
+    <div class="stat-card"><div class="stat-num">Burger King</div><div class="stat-label">commande sur WhatsApp</div></div>
+    <div class="stat-card"><div class="stat-num">Tasty Crousty</div><div class="stat-label">commande sur WhatsApp</div></div>
+    <div class="stat-card"><div class="stat-num">Chicken Street</div><div class="stat-label">commande sur WhatsApp</div></div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
+<!-- CE SOIR -->
 <section class="block" id="how">
   <div class="container">
     <div class="section-header">
-      <span class="eyebrow">Comment ça marche</span>
-      <h2 class="section-title">3 étapes. 24 heures. <span class="accent">Zéro prise de tête.</span></h2>
-      <p class="section-lede">On s'occupe de tout : menu, intégration caisse, QR code. Vous, vous cuisinez.</p>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">ÉTAPE 01</div>
-        <div class="step-title">Votre client vous envoie un « bonjour »</div>
-        <div class="step-body">Il scanne le QR code posé sur la vitrine, clique sur le lien dans votre bio Instagram, ou tape simplement votre numéro. Aucune app à télécharger, aucun compte à créer. C'est aussi simple que d'écrire à un ami.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">ÉTAPE 02</div>
-        <div class="step-title">Il compose sa commande tranquillement</div>
-        <div class="step-body">Votre carte apparaît, avec vos plats, vos photos, vos options. Il choisit, il personnalise, il paie. Tout se fait avec des boutons, à son rythme, sans rien taper.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">ÉTAPE 03</div>
-        <div class="step-title">Vous l'avez en caisse, proprement</div>
-        <div class="step-body">La commande tombe directement sur votre logiciel de caisse, structurée, lisible, prête à préparer. Plus de papier griffonné, plus de « attendez je répète » au téléphone.</div>
-      </div>
+      <h2 class="section-title">Un message. Votre carte. <span class="accent">Une commande en cuisine.</span></h2>
+      <p class="section-lede">Pas d’application, pas de compte, pas d’appel en plein rush.</p>
     </div>
   </div>
 </section>
 
-<!-- BENEFITS / IMPACT -->
+<!-- CROISSANCE -->
 <section class="block">
   <div class="container">
     <div class="section-header">
-      <span class="eyebrow">L'impact concret</span>
-      <h2 class="section-title">Ce que ça change <span class="accent">pour votre business.</span></h2>
-      <p class="section-lede">Même snack, même menu, même équipe. Juste les commandes que vous laissiez partir avant.</p>
+      <h2 class="section-title">Votre croissance <span class="accent">vous appartient.</span></h2>
+      <p class="section-lede">Parce que votre réussite ne devrait pas vous coûter plus cher.</p>
     </div>
-
-    <div class="impact">
-      <h3>Avant / Après</h3>
-      <table class="impact-table">
-        <thead>
-          <tr>
-            <th>Métrique</th>
-            <th>Sans MenuDirect</th>
-            <th>Avec MenuDirect</th>
-            <th>Impact</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="metric">Appels manqués pendant le rush</td>
-            <td class="without">Plusieurs par service</td>
-            <td class="with"><span class="tick">✓</span>Zéro — WhatsApp ne ferme jamais</td>
-            <td class="impact-col">Aucune commande perdue</td>
-          </tr>
-          <tr>
-            <td class="metric">Commission par commande</td>
-            <td class="without">25 à 35 % (Uber Eats)</td>
-            <td class="with"><span class="tick">✓</span>0 %</td>
-            <td class="impact-col">100% de vos marges</td>
-          </tr>
-          <tr>
-            <td class="metric">Contact client conservé</td>
-            <td class="without">Non — la plateforme le garde</td>
-            <td class="with"><span class="tick">✓</span>Oui — numéro WhatsApp récupéré</td>
-            <td class="impact-col">Vos clients restent vôtres</td>
-          </tr>
-          <tr>
-            <td class="metric">Délai de mise en ligne</td>
-            <td class="without">Semaines (formations, tablette)</td>
-            <td class="with"><span class="tick">✓</span>24 heures</td>
-            <td class="impact-col">Opérationnel demain</td>
-          </tr>
-          <tr>
-            <td class="metric">Erreurs de commande</td>
-            <td class="without">Fréquentes (téléphone)</td>
-            <td class="with"><span class="tick">✓</span>Zéro (boutons interactifs)</td>
-            <td class="impact-col">Zéro stress</td>
-          </tr>
-        </tbody>
-      </table>
-      <p class="impact-summary">Même snack, même menu, même équipe. Juste les commandes que vous laissiez partir avant.</p>
-    </div>
-
     <div class="benefits-grid">
       <div class="benefit">
-        <div class="benefit-title">Plus aucune commande qui passe à côté</div>
-        <div class="benefit-body">WhatsApp ne ferme jamais. Vos habitués commandent à 23h, pendant le coup de feu du midi, en pause café — même quand personne en salle ne peut décrocher.</div>
+        <div class="benefit-title">Votre soirée, en un coup d’œil</div>
+        <div class="benefit-body">Votre chiffre d’affaires, en direct sur votre téléphone.</div>
       </div>
       <div class="benefit">
-        <div class="benefit-title">Ce que vous cuisinez, vous le gardez</div>
-        <div class="benefit-body">Pas d'intermédiaire qui prend sa part. Chaque euro de commande rentre chez vous, comme au bon vieux temps où les gens venaient au comptoir.</div>
+        <div class="benefit-title">Chaque commande vous rapporte un client</div>
+        <div class="benefit-body">Son numéro reste chez vous. Cagnotte, promo du vendredi, code de bienvenue : il revient chez vous, pas chez le voisin.</div>
       </div>
       <div class="benefit">
-        <div class="benefit-title">Vos clients restent <span class="vos">VOS</span> clients</div>
-        <div class="benefit-body">Vous gardez leurs numéros. Une nouveauté dans la carte ? Une promo pour les habitués du vendredi ? Un message et c'est envoyé — taux d'ouverture : 98 %.</div>
-      </div>
-      <div class="benefit">
-        <div class="benefit-title">Opérationnel en 24 heures, vraiment</div>
-        <div class="benefit-body">Vous nous envoyez votre menu, même sur un bout de papier photographié. On s'occupe du reste. Demain, ça tourne. Aucune compétence technique de votre côté.</div>
+        <div class="benefit-title">0&nbsp;% de commission sur votre chiffre d’affaires</div>
+        <div class="benefit-body">Que votre client commande pour 15&nbsp;€ ou pour 100&nbsp;€, vos frais restent les mêmes. Un tarif fixe, aucun pourcentage sur vos ventes.</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MARKET PROOF -->
+<!-- ILS Y SONT DÉJÀ -->
 <section class="block">
   <div class="container">
     <div class="section-header">
-      <span class="eyebrow">Le marché</span>
-      <h2 class="section-title">Ce n'est pas une tendance. <span class="accent">C'est un virage.</span></h2>
-      <p class="section-lede">Les plus grands groupes mondiaux ont déjà basculé. Il est temps de suivre.</p>
+      <h2 class="section-title">Ils y sont <span class="accent">déjà.</span></h2>
     </div>
-    <p class="market-body">Le groupe Yum! Brands, propriétaire de KFC et Pizza Hut, a racheté la plateforme de commande WhatsApp Tictuk et l'a déployée dans 900 restaurants, dans 35 pays. Ce n'est plus une expérimentation. C'est un standard.</p>
-
-    <div class="proof-highlight">
-      <span class="big">900 restaurants</span> utilisent déjà la commande WhatsApp.
-    </div>
-
-    <div class="proof-sub-grid">
-      <div class="proof-sub">
-        <div class="n">1,24 Md$</div>
-        <div class="l">Marché WhatsApp Restaurants en 2024</div>
-      </div>
-      <div class="proof-sub">
-        <div class="n">75 %</div>
-        <div class="l">du CA des restaurants rapides passe par online/téléphone</div>
-      </div>
-    </div>
-
-    <div class="sources">Sources : CNBC (2021), Dataintelo (2024), PYMNTS.com (2025)</div>
+    <div class="proof-highlight">Krunchy Spot · O’Délice · Crousty’s Tacos</div>
   </div>
 </section>
 
@@ -1224,35 +1034,33 @@
 <section class="block" id="faq">
   <div class="container">
     <div class="section-header">
-      <span class="eyebrow">FAQ</span>
-      <h2 class="section-title">Les questions qu'on nous pose <span class="accent">le plus souvent.</span></h2>
-      <p class="section-lede">Vous avez d'autres interrogations ? Réservez un appel, on répond à tout.</p>
+      <h2 class="section-title">Vos <span class="accent">questions.</span></h2>
     </div>
 
     <div class="faq-list" style="margin-left: auto; margin-right: auto;">
       <div class="faq-item">
-        <button class="faq-q">Mes clients ne sont pas technophiles, ils n'utiliseront jamais ça.<span class="plus"></span></button>
-        <div class="faq-a"><div class="faq-a-inner">Vos clients savent envoyer un message WhatsApp à leur famille ? Alors ils savent commander. Il n'y a aucun texte à taper : tout se fait en appuyant sur des boutons. On a conçu l'expérience pour les utilisateurs les moins à l'aise avec la tech.</div></div>
+        <button class="faq-q">Mes clients doivent installer une application ?<span class="plus"></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Non. Ils écrivent sur WhatsApp, votre carte s’ouvre.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">J'ai déjà une page sur Uber Eats / Deliveroo, pourquoi changer ?<span class="plus"></span></button>
-        <div class="faq-a"><div class="faq-a-inner">On ne vous demande pas de quitter les plateformes. MenuDirect est un canal supplémentaire, sauf que celui-ci ne prend aucune commission et vous permet de garder le contact direct avec vos clients. Avec le temps, vous verrez naturellement vos commandes directes augmenter.</div></div>
+        <button class="faq-q">Je dois changer de caisse ?<span class="plus"></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Non. La commande arrive dans vos outils actuels.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">C'est compliqué à installer ?<span class="plus"></span></button>
-        <div class="faq-a"><div class="faq-a-inner">Vous nous envoyez votre menu (photo, PDF, même un message vocal). On configure tout. En 24h, votre système est opérationnel. La seule chose que vous avez à faire, c'est continuer à cuisiner.</div></div>
+        <button class="faq-q">Le client paie en ligne ?<span class="plus"></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Il paie comme d’habitude, au retrait ou à la livraison. Le paiement en ligne arrive bientôt.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">Et si je veux modifier mon menu ?<span class="plus"></span></button>
-        <div class="faq-a"><div class="faq-a-inner">Un message WhatsApp ou un email suffit. On met à jour votre menu dans la journée. Pas de back-office compliqué à apprendre.</div></div>
+        <button class="faq-q">C’est compliqué à mettre en place ?<span class="plus"></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Envoyez-nous votre carte, même en photo. On s’occupe du reste.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">Est-ce que ça marche avec ma caisse ?<span class="plus"></span></button>
-        <div class="faq-a"><div class="faq-a-inner">MenuDirect s'intègre avec les principaux logiciels de caisse via HubRise. Si votre caisse est compatible, les commandes arrivent directement sans ressaisie. Sinon, vous recevez un récap clair par WhatsApp ou sur un écran dédié.</div></div>
-      </div>
-      <div class="faq-item" id="pricing">
         <button class="faq-q">Combien ça coûte ?<span class="plus"></span></button>
-        <div class="faq-a"><div class="faq-a-inner">On propose une formule adaptée à chaque restaurant. Le plus simple : réservez un appel de 15 minutes et on vous fait une proposition sur mesure. Ce qui est certain, c'est que ça coûte infiniment moins que les 30% de commission des plateformes.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Un tarif fixe par commande, jamais un pourcentage de vos ventes. Écrivez-nous, on vous donne le détail.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Et si un produit est en rupture ?<span class="plus"></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Vous le retirez de la carte en un geste, depuis votre téléphone.</div></div>
       </div>
     </div>
   </div>
@@ -1261,14 +1069,8 @@
 <!-- FINAL CTA -->
 <section class="final" id="cta">
   <div class="container">
-    <h2>Demain, vous pourriez prendre vos commandes sur WhatsApp.</h2>
-    <p class="final-sub">Réservez un appel de 15 minutes. On vous montre le système en direct avec votre propre menu.</p>
-    <a href="https://calendar.app.google/fDMi2eQRbU1Qo3nm6" target="_blank" rel="noopener" class="btn-light">Réserver un appel de présentation <span>→</span></a>
-    <div class="reassurance">
-      <span>✓ Gratuit et sans engagement</span>
-      <span>✓ Résultat visible en 24h</span>
-      <span>✓ Aucune compétence technique requise</span>
-    </div>
+    <h2>Les grandes enseignes s’y sont mises. À votre tour.</h2>
+    <a href="https://wa.me/33785557054?text=Bonjour%2C%20je%20voudrais%20parler%20de%20mon%20restaurant%20avec%20MenuDirect" target="_blank" rel="noopener" class="btn-light">Parlons de votre restaurant <span>→</span></a>
   </div>
 </section>
 
@@ -1284,7 +1086,6 @@
         <h4>Produit</h4>
         <ul>
           <li><a href="#how">Comment ça marche</a></li>
-          <li><a href="#pricing">Tarifs</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="contact">Contact</a></li>
         </ul>
